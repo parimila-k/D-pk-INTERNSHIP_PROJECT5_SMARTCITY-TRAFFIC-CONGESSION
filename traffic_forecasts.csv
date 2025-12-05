@@ -1,0 +1,97 @@
+road_id,forecast_timestamp,predicted_congestion_index,predicted_avg_speed_kmph,recommendation
+R01,2025-12-04 03:51:35.792208,68.08,19.55,Adjust signal timing: Increase green in main direction; suggest minor reroutes.
+R01,2025-12-04 03:56:35.792208,68.08,19.55,Adjust signal timing: Increase green in main direction; suggest minor reroutes.
+R01,2025-12-04 04:01:35.792208,68.08,19.55,Adjust signal timing: Increase green in main direction; suggest minor reroutes.
+R01,2025-12-04 04:06:35.792208,68.08,19.55,Adjust signal timing: Increase green in main direction; suggest minor reroutes.
+R01,2025-12-04 04:11:35.792208,68.08,19.55,Adjust signal timing: Increase green in main direction; suggest minor reroutes.
+R01,2025-12-04 04:16:35.792208,68.08,19.55,Adjust signal timing: Increase green in main direction; suggest minor reroutes.
+R01,2025-12-04 04:21:35.792208,68.08,19.54,Adjust signal timing: Increase green in main direction; suggest minor reroutes.
+R01,2025-12-04 04:26:35.792208,68.08,19.54,Adjust signal timing: Increase green in main direction; suggest minor reroutes.
+R01,2025-12-04 04:31:35.792208,68.08,19.54,Adjust signal timing: Increase green in main direction; suggest minor reroutes.
+R01,2025-12-04 04:36:35.792208,68.08,19.54,Adjust signal timing: Increase green in main direction; suggest minor reroutes.
+R01,2025-12-04 04:41:35.792208,68.08,19.54,Adjust signal timing: Increase green in main direction; suggest minor reroutes.
+R01,2025-12-04 04:46:35.792208,68.08,19.54,Adjust signal timing: Increase green in main direction; suggest minor reroutes.
+R02,2025-12-04 03:51:35.792208,70.64,23.05,Reroute: High congestion. Suggest alternative arterial roads or public transit.
+R02,2025-12-04 03:56:35.792208,70.64,23.05,Reroute: High congestion. Suggest alternative arterial roads or public transit.
+R02,2025-12-04 04:01:35.792208,70.64,23.05,Reroute: High congestion. Suggest alternative arterial roads or public transit.
+R02,2025-12-04 04:06:35.792208,70.65,23.05,Reroute: High congestion. Suggest alternative arterial roads or public transit.
+R02,2025-12-04 04:11:35.792208,70.65,23.05,Reroute: High congestion. Suggest alternative arterial roads or public transit.
+R02,2025-12-04 04:16:35.792208,70.65,23.05,Reroute: High congestion. Suggest alternative arterial roads or public transit.
+R02,2025-12-04 04:21:35.792208,70.65,23.05,Reroute: High congestion. Suggest alternative arterial roads or public transit.
+R02,2025-12-04 04:26:35.792208,70.65,23.05,Reroute: High congestion. Suggest alternative arterial roads or public transit.
+R02,2025-12-04 04:31:35.792208,70.65,23.05,Reroute: High congestion. Suggest alternative arterial roads or public transit.
+R02,2025-12-04 04:36:35.792208,70.65,23.05,Reroute: High congestion. Suggest alternative arterial roads or public transit.
+R02,2025-12-04 04:41:35.792208,70.65,23.05,Reroute: High congestion. Suggest alternative arterial roads or public transit.
+R02,2025-12-04 04:46:35.792208,70.65,23.05,Reroute: High congestion. Suggest alternative arterial roads or public transit.
+R03,2025-12-04 03:51:35.792208,77.78,15.99,Reroute: High congestion. Suggest alternative arterial roads or public transit.
+R03,2025-12-04 03:56:35.792208,77.79,15.98,Reroute: High congestion. Suggest alternative arterial roads or public transit.
+R03,2025-12-04 04:01:35.792208,77.83,15.96,Reroute: High congestion. Suggest alternative arterial roads or public transit.
+R03,2025-12-04 04:06:35.792208,77.83,15.95,Reroute: High congestion. Suggest alternative arterial roads or public transit.
+R03,2025-12-04 04:11:35.792208,77.83,15.95,Reroute: High congestion. Suggest alternative arterial roads or public transit.
+R03,2025-12-04 04:16:35.792208,77.82,15.96,Reroute: High congestion. Suggest alternative arterial roads or public transit.
+R03,2025-12-04 04:21:35.792208,77.82,15.96,Reroute: High congestion. Suggest alternative arterial roads or public transit.
+R03,2025-12-04 04:26:35.792208,77.82,15.96,Reroute: High congestion. Suggest alternative arterial roads or public transit.
+R03,2025-12-04 04:31:35.792208,77.82,15.96,Reroute: High congestion. Suggest alternative arterial roads or public transit.
+R03,2025-12-04 04:36:35.792208,77.82,15.96,Reroute: High congestion. Suggest alternative arterial roads or public transit.
+R03,2025-12-04 04:41:35.792208,77.82,15.96,Reroute: High congestion. Suggest alternative arterial roads or public transit.
+R03,2025-12-04 04:46:35.792208,77.82,15.96,Reroute: High congestion. Suggest alternative arterial roads or public transit.
+R04,2025-12-04 03:51:35.792208,66.96,22.45,Adjust signal timing: Increase green in main direction; suggest minor reroutes.
+R04,2025-12-04 03:56:35.792208,66.96,22.45,Adjust signal timing: Increase green in main direction; suggest minor reroutes.
+R04,2025-12-04 04:01:35.792208,66.97,22.45,Adjust signal timing: Increase green in main direction; suggest minor reroutes.
+R04,2025-12-04 04:06:35.792208,66.97,22.45,Adjust signal timing: Increase green in main direction; suggest minor reroutes.
+R04,2025-12-04 04:11:35.792208,66.97,22.45,Adjust signal timing: Increase green in main direction; suggest minor reroutes.
+R04,2025-12-04 04:16:35.792208,66.97,22.45,Adjust signal timing: Increase green in main direction; suggest minor reroutes.
+R04,2025-12-04 04:21:35.792208,66.97,22.45,Adjust signal timing: Increase green in main direction; suggest minor reroutes.
+R04,2025-12-04 04:26:35.792208,66.97,22.45,Adjust signal timing: Increase green in main direction; suggest minor reroutes.
+R04,2025-12-04 04:31:35.792208,66.97,22.45,Adjust signal timing: Increase green in main direction; suggest minor reroutes.
+R04,2025-12-04 04:36:35.792208,66.97,22.45,Adjust signal timing: Increase green in main direction; suggest minor reroutes.
+R04,2025-12-04 04:41:35.792208,66.97,22.45,Adjust signal timing: Increase green in main direction; suggest minor reroutes.
+R04,2025-12-04 04:46:35.792208,66.96,22.45,Adjust signal timing: Increase green in main direction; suggest minor reroutes.
+R05,2025-12-04 03:51:35.792208,56.58,23.74,Adjust signal timing: Increase green in main direction; suggest minor reroutes.
+R05,2025-12-04 03:56:35.792208,56.59,23.74,Adjust signal timing: Increase green in main direction; suggest minor reroutes.
+R05,2025-12-04 04:01:35.792208,56.58,23.74,Adjust signal timing: Increase green in main direction; suggest minor reroutes.
+R05,2025-12-04 04:06:35.792208,56.58,23.74,Adjust signal timing: Increase green in main direction; suggest minor reroutes.
+R05,2025-12-04 04:11:35.792208,56.58,23.74,Adjust signal timing: Increase green in main direction; suggest minor reroutes.
+R05,2025-12-04 04:16:35.792208,56.58,23.74,Adjust signal timing: Increase green in main direction; suggest minor reroutes.
+R05,2025-12-04 04:21:35.792208,56.58,23.74,Adjust signal timing: Increase green in main direction; suggest minor reroutes.
+R05,2025-12-04 04:26:35.792208,56.59,23.74,Adjust signal timing: Increase green in main direction; suggest minor reroutes.
+R05,2025-12-04 04:31:35.792208,56.59,23.74,Adjust signal timing: Increase green in main direction; suggest minor reroutes.
+R05,2025-12-04 04:36:35.792208,56.59,23.74,Adjust signal timing: Increase green in main direction; suggest minor reroutes.
+R05,2025-12-04 04:41:35.792208,56.59,23.74,Adjust signal timing: Increase green in main direction; suggest minor reroutes.
+R05,2025-12-04 04:46:35.792208,56.58,23.74,Adjust signal timing: Increase green in main direction; suggest minor reroutes.
+R06,2025-12-04 03:51:35.792208,54.51,24.88,Adjust signal timing: Increase green in main direction; suggest minor reroutes.
+R06,2025-12-04 03:56:35.792208,54.5,24.88,Adjust signal timing: Increase green in main direction; suggest minor reroutes.
+R06,2025-12-04 04:01:35.792208,54.53,24.86,Adjust signal timing: Increase green in main direction; suggest minor reroutes.
+R06,2025-12-04 04:06:35.792208,54.53,24.86,Adjust signal timing: Increase green in main direction; suggest minor reroutes.
+R06,2025-12-04 04:11:35.792208,54.53,24.86,Adjust signal timing: Increase green in main direction; suggest minor reroutes.
+R06,2025-12-04 04:16:35.792208,54.52,24.87,Adjust signal timing: Increase green in main direction; suggest minor reroutes.
+R06,2025-12-04 04:21:35.792208,54.52,24.87,Adjust signal timing: Increase green in main direction; suggest minor reroutes.
+R06,2025-12-04 04:26:35.792208,54.5,24.88,Adjust signal timing: Increase green in main direction; suggest minor reroutes.
+R06,2025-12-04 04:31:35.792208,54.5,24.88,Adjust signal timing: Increase green in main direction; suggest minor reroutes.
+R06,2025-12-04 04:36:35.792208,54.5,24.88,Adjust signal timing: Increase green in main direction; suggest minor reroutes.
+R06,2025-12-04 04:41:35.792208,54.5,24.88,Adjust signal timing: Increase green in main direction; suggest minor reroutes.
+R06,2025-12-04 04:46:35.792208,54.5,24.88,Adjust signal timing: Increase green in main direction; suggest minor reroutes.
+R07,2025-12-04 03:51:35.792208,73.13,13.9,Reroute: High congestion. Suggest alternative arterial roads or public transit.
+R07,2025-12-04 03:56:35.792208,73.13,13.9,Reroute: High congestion. Suggest alternative arterial roads or public transit.
+R07,2025-12-04 04:01:35.792208,73.12,13.91,Reroute: High congestion. Suggest alternative arterial roads or public transit.
+R07,2025-12-04 04:06:35.792208,73.13,13.91,Reroute: High congestion. Suggest alternative arterial roads or public transit.
+R07,2025-12-04 04:11:35.792208,73.12,13.91,Reroute: High congestion. Suggest alternative arterial roads or public transit.
+R07,2025-12-04 04:16:35.792208,73.12,13.91,Reroute: High congestion. Suggest alternative arterial roads or public transit.
+R07,2025-12-04 04:21:35.792208,73.12,13.91,Reroute: High congestion. Suggest alternative arterial roads or public transit.
+R07,2025-12-04 04:26:35.792208,73.12,13.91,Reroute: High congestion. Suggest alternative arterial roads or public transit.
+R07,2025-12-04 04:31:35.792208,73.12,13.91,Reroute: High congestion. Suggest alternative arterial roads or public transit.
+R07,2025-12-04 04:36:35.792208,73.12,13.91,Reroute: High congestion. Suggest alternative arterial roads or public transit.
+R07,2025-12-04 04:41:35.792208,73.12,13.91,Reroute: High congestion. Suggest alternative arterial roads or public transit.
+R07,2025-12-04 04:46:35.792208,73.12,13.91,Reroute: High congestion. Suggest alternative arterial roads or public transit.
+R08,2025-12-04 03:51:35.792208,81.38,14.15,Reroute: High congestion. Suggest alternative arterial roads or public transit.
+R08,2025-12-04 03:56:35.792208,81.38,14.15,Reroute: High congestion. Suggest alternative arterial roads or public transit.
+R08,2025-12-04 04:01:35.792208,81.38,14.15,Reroute: High congestion. Suggest alternative arterial roads or public transit.
+R08,2025-12-04 04:06:35.792208,81.4,14.13,Reroute: High congestion. Suggest alternative arterial roads or public transit.
+R08,2025-12-04 04:11:35.792208,81.41,14.13,Reroute: High congestion. Suggest alternative arterial roads or public transit.
+R08,2025-12-04 04:16:35.792208,81.4,14.13,Reroute: High congestion. Suggest alternative arterial roads or public transit.
+R08,2025-12-04 04:21:35.792208,81.4,14.13,Reroute: High congestion. Suggest alternative arterial roads or public transit.
+R08,2025-12-04 04:26:35.792208,81.41,14.13,Reroute: High congestion. Suggest alternative arterial roads or public transit.
+R08,2025-12-04 04:31:35.792208,81.42,14.12,Reroute: High congestion. Suggest alternative arterial roads or public transit.
+R08,2025-12-04 04:36:35.792208,81.42,14.12,Reroute: High congestion. Suggest alternative arterial roads or public transit.
+R08,2025-12-04 04:41:35.792208,81.42,14.12,Reroute: High congestion. Suggest alternative arterial roads or public transit.
+R08,2025-12-04 04:46:35.792208,81.42,14.12,Reroute: High congestion. Suggest alternative arterial roads or public transit.
